@@ -1,4 +1,6 @@
 # CHICAP 모듈
+
+## 설정 방법
 - `DynamicModuleConfiguration.xml` 파일을 실험하는 기기에 맞게 수정
   - `hand_mocap.interface` 태그
     - commode: `ble` (기본값), `serial`
