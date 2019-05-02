@@ -1,2 +1,2 @@
 # CRSF 모듈
-- CHIC Hand MoCAP
+- [CHICAP](CRSF-Modules:-CHICAP): CHIC 핸드모캡
