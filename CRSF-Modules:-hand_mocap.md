@@ -1,4 +1,4 @@
-# CHICAP 모듈
+# CHIC 핸드모캡 모듈
 
 ## 설정 방법
 - `DynamicModuleConfiguration.xml` 파일을 실험하는 기기에 맞게 수정
