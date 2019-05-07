@@ -9,7 +9,7 @@
   - `name`: 카메라 이름
 - `enable_undistortion`: Undistortion 기능 활성화 여부
 
-#### 예시
+### 예시
 ```xml
 <pinhole_camera>
     <stereo_camera>
